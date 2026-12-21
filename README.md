@@ -1,6 +1,10 @@
+![CI](https://github.com/mfaisalrayhan/portfolio-cicd-demo/actions/workflows/ci.yml/badge.svg)
+
 # portfolio-cicd-demo
 
 API sederhana untuk portofolio DevOps (Hari 1: app + Docker).
+
+Alur CI: setiap push ke `main` → jalankan test → build image Docker → push ke GHCR.
 
 ## Endpoint
 
@@ -44,7 +48,7 @@ curl http://localhost:3000/health
 ## Status proyek
 
 - [x] Hari 1: API + unit test + Docker
-- [ ] Hari 2: GitHub Actions (CI)
+- [x] Hari 2: GitHub Actions (CI)
 - [ ] Hari 3: Deploy otomatis
 
 ## Skill yang dipakai
